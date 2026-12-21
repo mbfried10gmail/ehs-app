@@ -41,10 +41,12 @@
   .status.show { display:block; }
   .stores { margin-top: 22px; }
   .stores h2 { font-size:13px; text-transform:uppercase; letter-spacing:1.2px; color: var(--muted); text-align:center; margin: 0 0 12px; font-weight:600; }
-  .badges { display:flex; gap:14px; justify-content:center; align-items:center; flex-wrap:wrap; }
-  .badges a { display:inline-block; line-height:0; }
-  .badges img.apple { height: 48px; }
-  .badges img.play { height: 70px; margin: -11px -10px; }
+  .badges { display:flex; gap:12px; justify-content:center; align-items:center; flex-wrap:wrap; }
+  .badges a { display:inline-flex; align-items:center; justify-content:center; height:48px; line-height:0; }
+  .badges img { display:block; height:48px; width:auto; }
+  @media (max-width: 400px) {
+    .badges { flex-direction:column; gap:10px; }
+  }
   .qr { display:none; margin-top: 22px; text-align:center; border-top: 1px solid var(--silver); padding-top: 18px; }
   .qr img { width: 170px; height: 170px; image-rendering: pixelated; border: 6px solid #fff; outline: 1px solid var(--silver); border-radius: 10px; }
   .qr p { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
@@ -74,10 +76,10 @@
         <h2>Download the app</h2>
         <div class="badges">
           <a id="ios-link" href="https://apps.apple.com/us/app/ehs-recruiting-company/id6448920081" aria-label="Download on the App Store">
-            <img class="apple" src="badge-app-store.svg" alt="Download on the App Store">
+            <img class="apple" src="badge-app-store.svg" alt="Download on the App Store" width="144" height="48">
           </a>
           <a id="android-link" href="https://play.google.com/store/apps/details?id=co.ehs_recruiting_company" aria-label="Get it on Google Play">
-            <img class="play" src="badge-google-play.png" alt="Get it on Google Play">
+            <img class="play" src="badge-google-play.png" alt="Get it on Google Play" width="161" height="48">
           </a>
         </div>
       </div>
